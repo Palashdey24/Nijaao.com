@@ -4,48 +4,12 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="62cc2c79-57c0-4453-9e27-b89a3c1e5d2a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/docs/.last_build_id" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/AssetManifest.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/AssetManifest.bin.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/FontManifest.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/NOTICES" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/assets/logo/logo.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/assets/logo/logo.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/assets/logo/webtitle.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/assets/page_background.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/assets/product/1000055475-removebg-preview.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/assets/product/1000055869-removebg-preview.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/assets/product/1000055870-removebg-preview.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/assets/product/1000056218-removebg-preview.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/fonts/MaterialIcons-Regular.otf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/shaders/ink_sparkle.frag" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/assets/shaders/stretch_effect.frag" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/canvaskit.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/canvaskit.js.symbols" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/canvaskit.wasm" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/chromium/canvaskit.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/chromium/canvaskit.js.symbols" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/chromium/canvaskit.wasm" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/skwasm.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/skwasm.js.symbols" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/skwasm.wasm" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/skwasm_heavy.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/skwasm_heavy.js.symbols" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/canvaskit/skwasm_heavy.wasm" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/favicon.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/flutter.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/flutter_bootstrap.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/flutter_service_worker.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/icons/Icon-192.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/icons/Icon-512.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/icons/Icon-maskable-192.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/icons/Icon-maskable-512.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/main.dart.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/manifest.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/version.json" afterDir="false" />
+    <list default="true" id="62cc2c79-57c0-4453-9e27-b89a3c1e5d2a" name="Changes" comment="web">
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Flutter_Plugins.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/flutter_bootstrap.js" beforeDir="false" afterPath="$PROJECT_DIR$/docs/flutter_bootstrap.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/flutter_service_worker.js" beforeDir="false" afterPath="$PROJECT_DIR$/docs/flutter_service_worker.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nijaao_com/web/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/nijaao_com/web/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -58,18 +22,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Palashdey24"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Palashdey24&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Palashdey24/Nijaao.com.git",
-    "accountId": "99af7314-9f4a-48ca-ad83-b6cc363eec19"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Palashdey24/Nijaao.com.git&quot;,
+    &quot;accountId&quot;: &quot;99af7314-9f4a-48ca-ad83-b6cc363eec19&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0,
   &quot;fromUser&quot;: false
@@ -86,7 +50,9 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "dart.analysis.tool.window.visible": "false",
@@ -95,12 +61,16 @@
     "io.flutter.reload.alreadyRun": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/palashdey/StudioProjects/Nijaao_com/docs",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "dart.settings",
     "show.migrate.to.gradle.popup": "false"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/docs" />
       <recent name="$PROJECT_DIR$/nijaao_com" />
     </key>
   </component>
@@ -130,5 +100,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="web" />
+    <option name="LAST_COMMIT_MESSAGE" value="web" />
   </component>
 </project>
